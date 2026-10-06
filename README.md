@@ -1,61 +1,52 @@
-# 🇪🇬 Egypt Real Estate Price Prediction & Market Analysis
+# 🇪🇬 Egypt Real Estate — Price Prediction & Market Analysis
 
-An end-to-end Data Science project aimed at analyzing the Egyptian real estate market and building a high-accuracy predictive model for property prices using Machine Learning and Power BI.
+An end-to-end data science project for analyzing the Egyptian real-estate market and predicting property prices using **machine learning + Power BI**.
 
----
+## 🎯 Project Goal
+Turn raw property-market data into a complete analytics workflow: clean and prepare the data, explore the main price drivers, compare regression models, generate price predictions, and communicate market insights through an interactive dashboard.
 
-## 🚀 Project Overview
-This project provides a comprehensive solution for real estate investors and buyers. It handles raw market data, cleans it, and applies advanced ML algorithms to predict prices based on location, size, and property type.
+## 🧠 Machine Learning
+The project compares multiple regression approaches:
+- Linear Regression
+- XGBoost
+- Random Forest
 
-### 📊 Key Insights (from Dashboard):
-- **Winner Model:** Random Forest with **97.6% Accuracy (R² Score)**.
-- **Top Factor:** Location is the primary driver for price variations.
-- **Correlation:** Strong positive correlation between property size (SQM) and price.
+The strongest model in the project achieved approximately **0.98 R²**, with location and property size emerging as important price-related factors.
 
----
+> **Note:** R² is a regression goodness-of-fit metric, not classification accuracy.
 
-## 🛠️ Tools & Technologies
-- **Python:** Data Cleaning (Pandas, NumPy) & Machine Learning (Scikit-Learn, XGBoost).
-- **Power BI:** Data Modeling (Star Schema) & Interactive Dashboard.
-- **Jupyter Notebook:** For exploratory data analysis (EDA) and model training.
+## 📊 Market Analysis
+The Power BI component explores:
+- Property prices across locations
+- Price vs. property size
+- High-value areas
+- Payment-method distribution
+- Market-level patterns and comparisons
 
----
+## 🛠️ Tech Stack
+**Python · Pandas · NumPy · Scikit-learn · XGBoost · Jupyter Notebook · Power BI**
 
-## 📁 Project Structure
-- `Notebooks/`: Contains the Jupyter notebook with all the Python code.
-- `Data/`: Original and preprocessed datasets.
-- `Dashboard/`: Power BI file (.pbix) and PDF export of the analysis.
-- `Presentation/`: The project slide deck explaining the workflow.
+## 📂 Repository Highlights
+The repository includes:
+- The machine-learning / analysis notebook
+- Prepared dashboard data
+- Power BI dashboard
+- PDF dashboard export
+- Project presentation
 
----
-
-## 📈 Machine Learning Models
-We compared three different models to find the best fit:
-1. **Linear Regression:** 91% Accuracy.
-2. **XGBoost:** 96% Accuracy.
-3. **Random Forest:** **98% Accuracy** (The best performing model).
-
----
-
-## 🎨 Dashboard Preview
-The dashboard includes:
-- **Market Drivers:** Analysis of price vs. property size.
-- **Expensive Areas:** Top 10 locations by average price.
-- **Payment Methods:** Distribution between Cash and Installments.
-
----
-
-## 📝 How to use
+## 🚀 Run the Project
 1. Clone the repository.
-2. Run the `real state final v.ipynb` to see the data processing steps.
-3. Open `dachbored project.pbix` in Power BI Desktop to interact with the visualizations.
-
----
+2. Open the project notebook in Jupyter.
+3. Run the preprocessing, analysis, and regression workflow.
+4. Open the `.pbix` file with Power BI Desktop to explore the interactive dashboard.
 
 ## 👥 Contributors
-- **Abdulrahman Mohammed**
-- **Mohammed Anwar Elsawy**
-- **Kareem Mohamed**
-- **Omar Hasan**
+- Abdulrahman Mohammed
+- Mohammed Anwar Elsawy
+- Kareem Mohamed
+- Omar Hasan
 
-*Under supervision of: Shaimaa Bahaa*
+Supervised by **Shaimaa Bahaa**.
+
+---
+**Portfolio focus:** Regression · Market Analytics · Machine Learning · Power BI · Data Science
